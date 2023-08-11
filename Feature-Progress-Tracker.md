@@ -13,3 +13,4 @@ snowstream will never include the following features. Next to each listed featur
 - Audiobooks -> [Audiobookshelf](https://www.audiobookshelf.org/)
 - Music -> [Snowgloo](https://github.com/XBigTK13X/snowgloo)
 - Podcasts -> [Audiobookshelf](https://www.audiobookshelf.org/)
+- Photo/Video Albums -> [PhotoPrism](https://www.photoprism.app/)
